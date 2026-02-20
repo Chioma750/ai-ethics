@@ -65,6 +65,84 @@ print(checkPalindrome("A man a plan a canal Panama"))  # True
 
 # Part C: Testing Your Understanding 
 
+``` python
+def checkPalindrome(s):
+   cleaned = "".join(i.lower() for i in s if i.isalnum())
+   
+   for i in range(len(cleaned) // 2):
+       if cleaned[i] != cleaned[len(cleaned) - 1 - i]:
+           return False, i
+   
+   return True,
+#test cases
+print(checkPalindrome("racecar"))
+print(checkPalindrome("hello")) 
+print(checkPalindrome("A man a plan a canal Panama"))
+```
+## Then use AI strategically:"I modified my palindrome function to handle more cases.Did I miss anything? Can it be more efficient?"
+### what I might have missed:
+> * 1. Empty string handling
+  * 2. Single character strings
+  * 3. Unicode/non-ASCII characters
+### Can it be more efficient?
+> * 1. Reduce Memory Usage (Two-pointer in-place)
+  * 2. Early Exit Optimization
+  * 3. Consider Using filter() for Functional Style
+
+# Part D: The Fairness Contract
+# fairness_contract.md
+
+## I will use AI when:
+
+> * My code keeps failing and I have already made three different attempts on my own.
+  * I stare at an error message for 10 minutes and still don't get what it means.
+  * I finish an exercise and wonder "is there a cleaner way to write this?"
+
+## I will NOT use AI when:
+
+> * I just opened the exercise and have not written a single line yet.
+  * It is a quiz day and I need to show what I actually remember.
+  * I am still confused about loops and someone suggests "just ask AI to explain."
+
+## I know I'm using AI fairly when:
+
+> * Someone asks about my code and I don't need to copy-paste from ChatGPT to answer.
+  * Next week I solve a similar exercise without opening the AI tab at all.
+  * I catch myself thinking "oh, now I get why we do it this way."
+
+**Signed:** Ugwu Chioma Ruth
+
+**Date:** 2026-02-20
+
+# Part E: Real-World Scenario Analysis
+## Interview: "Explain how you'd implement a caching system." If you always relied on AI, can you answer?
+> Ans: Over-reliance on AI can leave me unprepared to design or troubleshoot caching manually.And it can also cause crash in the system design and using AI for system design would be easier but won't be efficient so before using it you must preview it over and over to fix it before using it.
+## Production bug at 2 AM: AI is unavailable. Can you debug code you don't fully understand?
+> Ans: maybe yes, what i will do is that i will take a look at the code closely and try reading and understanding it, then watching youtube video and reading documentation on the concept of the code with that i may try fixing the debug.
+## New tech with little documentation: If you never learned to read docs and experiment, what happens?
+> Ans: if I never learned to read documentations and experiment, I will stay a beginner forever, always dependent on others to show me the way.
+## Write a paragraph: How does using AI fairly now prepare you for these scenarios?
+> Using AI fairly now rather than using AI as a shortcut helps me builds the self reliance I'll need when AI is not there to hold my hand.
+
+# Part F: Building Irreplaceable Skills
+## Rate yourself 1–5 and write an improvement plan for your lowest area:
+
+| Skill                  | Description                | Rating | Improvement Plan        |
+| ----------------------- | ----------------- | -------- | ----------------- |
+| Problem Decomposition  | Breaking down problems logically | 3/5   | Write plain English steps before coding, deliberately split tasks into 4 or more smaller pieces, and practice decomposition daily on non-coding problems to build the habit.
+| Systems Thinking       | Understanding how components interact | 3/5 | Track how data flows through every layer of the system, investigate errors by working backwards from the symptom to the source, and consistently anticipate how modifying one component will affect related parts.
+| Critical Evaluation    | Knowing when code is wrong or inefficient | 3/5 | Use a systematic review checklist, actively test edge cases with "what if" questions, and practice comparing multiple solutions to understand their trade-offs. 
+| Debugging Mindset      | Investigating unexpected behavior  | 3/5   | Always reproduce the bug first before attempting a fix, test each potential cause individually with small experiments, and make reading the complete error message and stack trace your very first step.
+| Conceptual Understanding | Knowing WHY, not just HOW  | 2/5  | Read official documentation principles section, teach concepts aloud to identify gaps, and mentally trace what happens at the level below your code.
+
+## my lowest-rated skill is Conceptual Understanding(the "why")
+### And this are the actions I will take this week to improve it without outsourcing thinking to AI
+> * Read the official documentation's mostly on "how it works" section.
+  * Explain it to an imaginary colleague.
+  * Create personal documentation on the core principles.
+
+
+
 
 
 
