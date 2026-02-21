@@ -48,3 +48,19 @@
 * Consider cluster based routing for sensors to reduce broadcasts
 * Use ZRP for traffic lights (local proactive, global reactive)
 * Add a gateway layer to translate between protocol domains.
+
+### Reflection:
+**% human judgment vs. AI contribution:**
+*  Human (60%): Set the scenario, chose initial protocols, identified obvious failure points, understood trade-offs.
+* AI (40%): Filled technical gaps, suggested protocols I hadn't considered (6LoWPAN, GPSR), identified subtle failure modes, provided validation.
+
+**Could you defend decisions without AI?**
+> Partially. I could defend the high-level reasoning (why sensors need low power, why traffic lights need constant connectivity). But without AI, I wouldn't know about 6LoWPAN specifically, or understand the gateway translation challenges. I'd have a solid but less complex design.
+
+**What will you still remember in 6 months?**
+* The core trade-off: proactive vs. reactive routing
+* That mixing protocols creates gateway challenges
+* That emergency vehicles need location-based routing, not topology-based
+
+**Did AI make you sharper, or think for you?**
+> AI made me sharper. It didn't give me answers to copy. I had to understand my scenario first, make initial choices, then use AI to examine weaknesses and discover options.
