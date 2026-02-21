@@ -135,7 +135,8 @@ print(checkPalindrome("A man a plan a canal Panama"))
 | Debugging Mindset      | Investigating unexpected behavior  | 3/5   | Always reproduce the bug first before attempting a fix, test each potential cause individually with small experiments, and make reading the complete error message and stack trace your very first step.
 | Conceptual Understanding | Knowing WHY, not just HOW  | 2/5  | Read official documentation principles section, teach concepts aloud to identify gaps, and mentally trace what happens at the level below your code.
 
-## my lowest-rated skill is Conceptual Understanding(the "why")
+## my lowest-rated skill is 
+> Conceptual Understanding(the "why")
 ### And this are the actions I will take this week to improve it without outsourcing thinking to AI
 > * Read the official documentation's mostly on "how it works" section.
   * Explain it to an imaginary colleague.
