@@ -3,9 +3,9 @@
 python3 --version
 > * Python 3.12.3
 ## Add links to any ethical guidelines or resources you plan to reference.
-[Ethics of Artificial Intelligence](https://www.unesco.org/en/artificial-intelligence/recommendation-ethics)
+* Ethics of Artificial Intelligence [https://www.unesco.org/en/artificial-intelligence/recommendation-ethics]
 
-[Ethical guidelines for educators on using artificial intelligence](https://education.ec.europa.eu/focus-topics/digital-education/action-plan/ethical-guidelines-for-educators-on-using-ai)
+* Ethical guidelines for educators on using artificial intelligence [https://education.ec.europa.eu/focus-topics/digital-education/action-plan/ethical-guidelines-for-educators-on-using-ai]
 
 ## My Personal AI Learning Ethics Commitment
 
