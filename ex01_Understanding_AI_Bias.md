@@ -2,10 +2,10 @@
 
 ## Find or simulate a short example of model bias (e.g., gender, nationality, profession).
 **Example of Model Bias**
-> A facial recognition system is tested and shows higher error rates for people with darker skin tones, especially women, misidentifying them more often than lighter-skinned individuals.
+> Racial and gender bias in AI
 ## Explain in your own words why that bias may exist.
 **Why That Bias May Exist**
-> The bias exists because the AI was trained on data that overrepresented lighter-skinned individuals and men, so it learned to be more accurate for those groups while performing poorly on people with darker skin tones and women, essentially amplifying the same inequalities that existed in the data it was fed.
+> The bias exists because the AI was trained on data that overrepresented lighter-skinned individuals, so it learned to be more accurate for those groups while performing poorly on people with darker skin tones, essentially amplifying the same inequalities that existed in the data it was fed.
 ## Propose one mitigation (data balancing, prompt phrasing, model choice).
 **Proposed Mitigation**
 > The AI was unfair because it learned from mostly one type of person. To fix it, give it more examples of all kinds of people, create fake variety from what you have, and program it to care about being fair to everyone.
